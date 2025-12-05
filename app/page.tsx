@@ -1,7 +1,6 @@
 
 import ExploreBtn from "./components/ExploreBtn"
-import EventCard from "./components/EventCard"
-import { time } from "console"
+
 
 
 const events = [
